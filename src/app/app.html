@@ -1,0 +1,15 @@
+{{ log }}
+
+<app-header></app-header>
+
+<main>
+  <app-calculator (annualInfo)="annualInfo.set($event)" />
+
+  @if (annualInfo().length) {
+  <app-annual-results-table [items]="annualInfo()" />
+  } @else {
+  <p class="placeholder">
+    Please enter your investment details and press "Calculate" to see the annual results.
+  </p>
+  }
+</main>

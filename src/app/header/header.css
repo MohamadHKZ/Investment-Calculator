@@ -1,0 +1,16 @@
+header{
+    width: 50%;
+    height: auto;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.logo{
+    height: 15%;
+    width: 15%;
+}
+
+.heading{
+    margin: 15px 0;
+    font-size: 30px;
+}

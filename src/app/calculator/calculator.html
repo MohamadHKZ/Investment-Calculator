@@ -1,0 +1,56 @@
+<form class="grid-container" (ngSubmit)="onSubmit()">
+  {{ log }}
+  <div>
+    <label for="investmentAmount">Investment Amount</label>
+    <br />
+    <input
+      type="number"
+      id="investmentAmount"
+      name="investmentAmount"
+      placeholder="Enter investment amount"
+      [(ngModel)]="investmentInfo().investmentAmount"
+      min="0"
+    />
+  </div>
+
+  <div>
+    <label for="AnnualInvestment">Annual Investment</label>
+    <br />
+    <input
+      type="number"
+      id="AnnualInvestment"
+      name="annualInvestment"
+      placeholder="Enter annual investment"
+      [(ngModel)]="investmentInfo().annualInvestment"
+      min="0"
+    />
+  </div>
+
+  <div>
+    <label for="ExpectedReturn">Expected Return</label>
+    <br />
+    <input
+      type="number"
+      id="ExpectedReturn"
+      name="expectedReturn"
+      placeholder="Enter expected return"
+      [(ngModel)]="investmentInfo().expectedReturn"
+      min="0"
+    />
+  </div>
+
+  <div>
+    <label for="Duration">Investment Duration (years)</label>
+    <br />
+    <input
+      type="number"
+      id="Duration"
+      name="investmentDuration"
+      placeholder="Enter investment duration"
+      [(ngModel)]="investmentInfo().investmentDuration"
+      min="0"
+    />
+  </div>
+
+  <button type="submit" class="calculate-button">Calculate</button>
+</form>

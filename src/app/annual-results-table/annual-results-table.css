@@ -1,0 +1,43 @@
+.table-container{
+    max-height: 180px;
+    overflow-y: auto;
+}
+
+.table-container::-webkit-scrollbar {
+    width: 5px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+    background-color: var(--primary-color);
+    border-radius: 10px;
+}
+
+table{
+    text-align: center;
+    border-collapse: collapse;
+}
+
+table thead {
+    position: sticky;
+    top: 0px;
+    backdrop-filter: blur(40px);           /* THE BLUR MAGIC */
+    -webkit-backdrop-filter: blur(40px);   /* Safari support */
+    border-radius: 10px 10px 0 0;
+}
+
+table thead::after{
+    content: "";
+    height: 5px;
+    background: var(--primary-color);
+    border-radius: 0 0 10px 10px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+
+table td,
+table th {
+    padding: 15px;
+}
